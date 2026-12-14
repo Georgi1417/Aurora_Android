@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Aurora" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/aurora_crimson</item>
+        <item name="colorOnPrimary">@color/aurora_text_primary</item>
+        <item name="colorSecondary">@color/aurora_crimson_bright</item>
+        <item name="android:colorBackground">@color/aurora_background</item>
+        <item name="colorSurface">@color/aurora_surface</item>
+        <item name="colorOnSurface">@color/aurora_text_primary</item>
+
+        <!-- Zero white flash on cold start -->
+        <item name="android:windowBackground">@color/aurora_background</item>
+        <item name="android:statusBarColor">@color/aurora_background</item>
+        <item name="android:navigationBarColor">@color/aurora_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

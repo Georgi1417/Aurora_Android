@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aurora</string>
+    <string name="brand_wordmark">AURORA</string>
+    <string name="brand_subtitle">CINEMA</string>
+
+    <!-- Splash / Server Wake-Up Copy -->
+    <string name="splash_status_connecting">Connecting to Aurora…</string>
+    <string name="splash_status_waking">Waking up Aurora server…</string>
+    <string name="splash_status_almost_ready">Server is waking from sleep, almost there…</string>
+    <string name="splash_subtext_cold_start">Free-tier servers can take 20–50 seconds to wake up on first load.</string>
+
+    <!-- Offline / Error Copy -->
+    <string name="error_title_offline">No Internet Connection</string>
+    <string name="error_message_offline">Check your Wi-Fi or mobile data connection and try again.</string>
+    <string name="error_title_server">Couldn\'t Reach Aurora</string>
+    <string name="error_message_server">The Aurora server didn\'t respond in time. It may still be waking up — tap Retry in a moment.</string>
+    <string name="error_title_http">Aurora Server Unavailable</string>
+    <string name="error_message_http">The server returned an error (HTTP %1$d). Wait a few seconds and tap Retry.</string>
+    <string name="action_retry">Retry</string>
+
+    <!-- Navigation -->
+    <string name="press_back_again_to_exit">Press back again to exit</string>
+</resources>

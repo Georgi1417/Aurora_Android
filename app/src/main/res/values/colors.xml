@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aurora Cinema Noir Palette -->
+    <color name="aurora_background">#0A0A0C</color>
+    <color name="aurora_surface">#141418</color>
+    <color name="aurora_surface_elevated">#1C1C22</color>
+    <color name="aurora_crimson">#E50914</color>
+    <color name="aurora_crimson_bright">#FF2A36</color>
+    <color name="aurora_crimson_dark">#B20710</color>
+    <color name="aurora_crimson_tint">#29E50914</color>
+    <color name="aurora_text_primary">#F5F5F7</color>
+    <color name="aurora_text_secondary">#A1A1AA</color>
+    <color name="aurora_text_muted">#71717A</color>
+    <color name="aurora_progress_track">#22222A</color>
+    <color name="aurora_border">#27272F</color>
+    <color name="black">#000000</color>
+</resources>

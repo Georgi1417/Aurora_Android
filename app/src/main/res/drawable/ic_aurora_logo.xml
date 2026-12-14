@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Outer rounded cinema badge -->
+    <path
+        android:fillColor="#14141A"
+        android:pathData="M24,4 L72,4 A20,20 0 0,1 92,24 L92,72 A20,20 0 0,1 72,92 L24,92 A20,20 0 0,1 4,72 L4,24 A20,20 0 0,1 24,4 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#2A2A35" />
+
+    <!-- Left crimson leg -->
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M48,18 L22,76 L33.5,76 L48,43.5 Z" />
+
+    <!-- Right highlighted leg -->
+    <path
+        android:fillColor="#FF2632"
+        android:pathData="M48,18 L48,43.5 L62.5,76 L74,76 Z" />
+
+    <!-- Cinema play triangle -->
+    <path
+        android:fillColor="#F5F5F7"
+        android:pathData="M43,54 L56.5,61.5 L43,69 Z" />
+</vector>

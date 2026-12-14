@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/aurora_background">
+
+    <!-- Safe-area padded container so top navbar never overlaps notch or status bar -->
+    <FrameLayout
+        android:id="@+id/contentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/aurora_background">
+
+        <!-- Main Aurora WebView -->
+        <WebView
+            android:id="@+id/webView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/aurora_background"
+            android:visibility="invisible" />
+
+        <!-- Sleek Cinema Noir Splash / Server Wake-Up Overlay -->
+        <LinearLayout
+            android:id="@+id/splashOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_splash_glow"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="36dp">
+
+            <ImageView
+                android:id="@+id/splashLogo"
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:contentDescription="@string/app_name"
+                android:src="@drawable/ic_aurora_logo" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.28"
+                android:text="@string/brand_wordmark"
+                android:textColor="@color/aurora_text_primary"
+                android:textSize="26sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.38"
+                android:text="@string/brand_subtitle"
+                android:textColor="@color/aurora_crimson"
+                android:textSize="11sp" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/splashProgress"
+                android:layout_width="180dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="36dp"
+                android:indeterminate="true"
+                app:indicatorColor="@color/aurora_crimson"
+                app:trackColor="@color/aurora_progress_track"
+                app:trackCornerRadius="4dp"
+                app:trackThickness="3dp" />
+
+            <TextView
+                android:id="@+id/splashStatusText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="@string/splash_status_connecting"
+                android:textColor="@color/aurora_text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/splashSubText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:alpha="0"
+                android:gravity="center"
+                android:lineSpacingMultiplier="1.25"
+                android:text="@string/splash_subtext_cold_start"
+                android:textColor="@color/aurora_text_muted"
+                android:textSize="12sp"
+                android:visibility="invisible" />
+        </LinearLayout>
+
+        <!-- Clean Native Dark Offline / Error Overlay -->
+        <LinearLayout
+            android:id="@+id/errorOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/aurora_background"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="36dp"
+            android:visibility="gone">
+
+            <FrameLayout
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:background="@drawable/bg_error_badge">
+
+                <ImageView
+                    android:layout_width="34dp"
+                    android:layout_height="34dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/error_title_offline"
+                    android:src="@drawable/ic_offline_signal" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/errorTitleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:text="@string/error_title_offline"
+                android:textColor="@color/aurora_text_primary"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/errorMessageText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:lineSpacingMultiplier="1.35"
+                android:text="@string/error_message_offline"
+                android:textColor="@color/aurora_text_secondary"
+                android:textSize="14sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/retryButton"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginTop="28dp"
+                android:minWidth="168dp"
+                android:text="@string/action_retry"
+                android:textAllCaps="false"
+                android:textColor="@color/aurora_text_primary"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/aurora_crimson"
+                app:cornerRadius="24dp"
+                app:rippleColor="@color/aurora_crimson_bright" />
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- Fullscreen Video Container (true edge-to-edge, outside safe-area insets) -->
+    <FrameLayout
+        android:id="@+id/fullscreenContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/black"
+        android:visibility="gone" />
+
+</FrameLayout>

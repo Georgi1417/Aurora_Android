@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Strictly require HTTPS for Aurora itself -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">aurora-b1t5.onrender.com</domain>
+    </domain-config>
+
+    <!-- Allow system CAs; permit passive cleartext only if a third-party video CDN serves an HTTP stream -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
